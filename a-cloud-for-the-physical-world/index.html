@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Cloud for the Physical World</title>
+<meta name="description" content="8분짜리 영어 낭독 원고. 먼저 듣고, 원어민처럼 소리 내 읽는다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A Cloud for the Physical World">
+<meta property="og:description" content="8분짜리 영어 낭독 원고. 먼저 듣고, 원어민처럼 소리 내 읽는다.">
+<meta property="og:image" content="https://wakeupjin.github.io/read-aloud/a-cloud-for-the-physical-world/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/reader.css">
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker" lang="ko">낭독 원고 11</p>
+  <h1>A Cloud for the Physical World</h1>
+  <p class="meta" lang="ko">소리 내 읽으면 8분쯤 걸린다</p>
+
+  <details class="onboard" id="onboard" open lang="ko">
+  <summary>낭독하는 법</summary>
+  <p class="lead">이 원고는 정찬용 박사의 책 영어공부 절대로 하지 마라에 나오는 낭독법대로 읽는다. 아기가 모국어를 익히는 순서 그대로, 먼저 듣고 흉내 내고 소리 내 읽는다.</p>
+  <ol class="steps">
+    <li><b>먼저 듣는다</b><span>문단 앞 ▶를 눌러 원어민 소리를 듣는다. 뜻은 해석하지 않고 소리만 듣는다.</span></li>
+    <li><b>성대모사하듯 따라 읽는다</b><span>큰 소리로 처음부터 끝까지 읽는다. 발음과 억양을 그대로 흉내 낸다. 쉼표에서 숨 쉬고, 앞에 앉은 사람에게 설명해 주듯 천천히 읽는다.</span></li>
+    <li><b>녹음해서 들어 본다</b><span>읽을 때는 잘한 것 같아도, 녹음을 들으면 어색한 곳이 들린다. 그 문단만 다시 듣고 다시 읽는다. 입에 붙었다 싶으면 끝낸다.</span></li>
+  </ol>
+  <ul class="rules">
+    <li>다 이해 안 돼도 괜찮다. 같은 글을 몇 번 소리 내 읽다 보면 뜻이 저절로 잡힌다.</li>
+    <li>모르는 단어는 찾지 않는다. 자주 나오는 단어는 결국 뇌가 알아서 익힌다. 정 궁금한 것만 영영사전으로 보고, 한국어로 번역하지 않는다.</li>
+    <li>외우지 않는다. 소리 내 읽기만 해도 머리에 남고, 필요할 때 입으로 나온다.</li>
+    <li>일주일에 하루는 영어를 쉰다.</li>
+  </ul>
+  <details class="why">
+    <summary>왜 이렇게 읽나</summary>
+    <p>우리는 한국어를 문법책이나 단어장으로 익히지 않았다. 몇 년을 듣고 흉내 내고 말하다 보니, 어느새 머리보다 혀가 먼저 말하게 됐다.</p>
+    <p>정찬용 박사는 이걸 체화라고 부른다. 자전거나 수영처럼 몸이 익히는 거라, 한동안 쉬어도 다시 하면 된다. 외운 단어는 시간이 지나면 잊히지만, 입에 붙은 소리는 남는다.</p>
+    <p>나도 이 방법으로 영어를 익혔다. 박사님께 배우면서 처음엔 듣기만 했고, 그다음엔 원서를 소리 내 읽으며 걸어 다녔다.</p>
+    <p class="src">방법 출처: 정찬용 박사의 영어공부 절대로 하지 마라와 그 개정판. 설명은 책 내용을 바탕으로 직접 정리했다. 원고 음성은 AI 음성이다.</p>
+  </details>
+  <button class="primary start" id="start" type="button">첫 문단 듣고 시작하기</button>
+</details>
+
+  <div class="bar">
+    <button id="listen-all" class="primary" type="button">전체 듣기</button>
+    <button id="stop" type="button">멈춤</button>
+    <select id="rate" aria-label="속도">
+      <option value="0.8">0.8x</option>
+      <option value="0.9">0.9x</option>
+      <option value="1" selected>1.0x</option>
+    </select>
+    <button id="size" type="button" aria-label="글자 크기">Aa</button>
+    <span class="spacer"></span>
+    <button id="rec" class="rec" type="button">내 목소리 녹음</button>
+  </div>
+  <div id="rec-out" class="rec-out"><audio id="rec-audio" controls></audio><a id="rec-save" href="#">내 낭독 저장</a></div>
+
+    <article class="script" lang="en" data-audio="1">
+    <h3>A follow-up</h3>
+    <p class="p"><span class="t">My last post was about a fight on X. Yann LeCun posted a calculation saying that a data center in space would cost about ten times more than one on Earth. Elon Musk answered that Yann is "just not that smart."</span></p>
+    <p class="p"><span class="t">This is a follow-up to that post. I think the story under the fight is very important, so I made a second part.</span></p>
+    <h3>Why does he keep saying it?</h3>
+    <p class="p"><span class="t">Musk keeps naming milestones that almost nobody thinks he can reach. In June he said SpaceX wants to be launching a gigawatt of AI satellites a year by the end of 2027. After that comes ten gigawatts, then a hundred, and one day a terawatt a year. To get there, he said, SpaceX has to go from lifting about 2,500 tons a year to about a million tons a year. Last week the FCC gave SpaceX permission to put up to one million of these satellites in orbit.</span></p>
+    <p class="p"><span class="t">So why does he keep saying it? Is it for the money SpaceX could make by renting out data centers in space? I really don't think so.</span></p>
+    <h3>A cloud for words</h3>
+    <p class="p"><span class="t">Think about what the big new data centers on Earth are for. They are built mostly for language models. We type or we talk, and the model answers. First the model is trained, and after that it is run again and again for every question. That second part is called inference.</span></p>
+    <p class="p"><span class="t">A new kind of company has grown up to do this work. People call them neoclouds. They fill buildings with chips and rent them out. So what the neoclouds are building on Earth is a cloud for words.</span></p>
+    <h3>The next customer is a robot</h3>
+    <p class="p"><span class="t">AI is already moving out of words and into cars and robots, into machines that have to act in the physical world. People call this physical AI. Physical AI needs inference too, and it has to keep learning. I think it will need far more of both than language ever did.</span></p>
+    <p class="p"><span class="t">In the video from that post, LeCun says no text in the world explains what happens when you push a table with something sitting on it. I used that clip as a prediction that went wrong, and for chatbots it did go wrong. For a robot, though, he has a point. A robot will not learn to carry a glass of water by reading. It has to watch, and it has to try.</span></p>
+    <p class="p"><span class="t">LeCun even has a number for this. He says a four-year-old child has been awake for about 16,000 hours, and in that time the child's eyes have taken in about as much data as all the text the biggest language models were trained on.</span></p>
+    <p class="p"><span class="t">Now put robots into that number. A million robots, all working at the same time, would see 16,000 hours of the world in less than a minute. Most of it is the same thing over and over, and LeCun says that about children too. But somebody still has to store it, sort it, and train on it. And the physical world never runs out of new situations, so the training never really ends.</span></p>
+    <h3>Where the thinking happens</h3>
+    <p class="p"><span class="t">I have to be careful here. A robot cannot wait for an answer from the sky before it catches a falling glass. Its reflexes have to run on a chip inside its own body. Musk's plan says the same thing. Terafab, the chip factory that Tesla and SpaceX are planning in Texas, is supposed to make two kinds of chips. One kind goes into cars and Optimus robots. The other is a tougher chip made to run in space.</span></p>
+    <p class="p"><span class="t">Then look at the sizes he gave. He said the whole world makes about 20 gigawatts of AI chips a year right now, and that this is about 2 percent of what his companies will need one day. For the ground, he guessed 100 to 200 gigawatts a year. For space, about a terawatt.</span></p>
+    <p class="p"><span class="t">So in his own plan, the part in space is five to ten times bigger than the part on the ground. When he explains why it has to be space, he talks about power. There is not enough of it on the ground. As far as I have seen, he does not spell out what all that computing will be used for. My reading is that it is for the physical world. The body of the robot acts. The cloud above it keeps learning from what millions of bodies see, and it may do the heavy thinking that does not fit inside a body.</span></p>
+    <h3>Earth for words, space for the world</h3>
+    <p class="p"><span class="t">If I am right, the picture looks like this. The neoclouds on Earth are building the cloud for language. The cloud for the physical world is too big for the power grid we have, so it has to go somewhere else. Musk is putting it in orbit. And the first customer is Musk himself, with his cars, his robots and his models.</span></p>
+    <p class="p"><span class="t">So when he repeats those milestones, I hear a man working out how to power his own machines.</span></p>
+    <p class="p"><span class="t">All of this rests on one assumption. I am assuming that physical AI will work the way language AI works. You train a model in a huge cluster, and then you run it over and over. If it turns out to work some other way, my picture changes.</span></p>
+    <h3>What I will watch</h3>
+    <p class="p"><span class="t">I have been a Tesla investor for almost eight years. I lean toward Musk, and I know it.</span></p>
+    <p class="p"><span class="t">The numbers against him are real. An estimate I quoted last week says that running a chip in orbit costs more than four times what it costs on Earth today. Google says a launch has to come down to about 200 dollars a kilogram before any of this makes sense, and today it is around 1,000. Even the license is patient. The FCC gave SpaceX until 2033 to launch its first working satellite.</span></p>
+    <p class="p"><span class="t">Guessing the revenue from space is beyond me, so I will watch simpler things. How much does it cost to put one kilogram in orbit? Is SpaceX really launching a gigawatt a year by the end of 2027, the date Musk gave himself? And are the robots showing up in real numbers? Without robots, the cloud above has nothing to learn from.</span></p>
+    <p class="p"><span class="t">There is one more thing I want to keep in mind as an investor. With language, inference happens in a data center, so the money goes to whoever owns the data center. With robots, a lot of the inference moves inside the machine. So I can't assume that the companies winning the cloud for words will also win the cloud for the physical world.</span></p>
+    <h3>Under the fight</h3>
+    <p class="p"><span class="t">My last post was about a fight between two famous men. Under the fight there is a bigger question, which is where the learning for the physical world is going to happen. I think Musk made up his mind about that a while ago. I will keep watching whether the numbers follow him.</span></p>
+  </article>
+
+  <footer>
+    낭독 원고 · <a href="https://www.threads.com/@worldwideworkalot">@worldwideworkalot</a>. 르쿤과 머스크의 우주 데이터센터 싸움에 이어, 그 연산을 누가 쓰게 될지를 쉬운 영어로 직접 썼다. 투자 권유가 아니다.
+    <br><a href="../">다른 낭독 원고</a>
+  </footer>
+</div>
+<script src="../assets/reader.js"></script>
+</body>
+</html>
