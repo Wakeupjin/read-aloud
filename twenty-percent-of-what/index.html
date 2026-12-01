@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twenty Percent of What?</title>
+<meta name="description" content="6분짜리 영어 낭독 원고. 먼저 듣고, 원어민처럼 소리 내 읽는다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Twenty Percent of What?">
+<meta property="og:description" content="6분짜리 영어 낭독 원고. 먼저 듣고, 원어민처럼 소리 내 읽는다.">
+<meta property="og:image" content="https://wakeupjin.github.io/read-aloud/twenty-percent-of-what/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/reader.css">
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker" lang="ko">낭독 원고 12</p>
+  <h1>Twenty Percent of What?</h1>
+  <p class="meta" lang="ko">소리 내 읽으면 6분쯤 걸린다</p>
+
+  <details class="onboard" id="onboard" open lang="ko">
+  <summary>낭독하는 법</summary>
+  <p class="lead">이 원고는 정찬용 박사의 책 영어공부 절대로 하지 마라에 나오는 낭독법대로 읽는다. 아기가 모국어를 익히는 순서 그대로, 먼저 듣고 흉내 내고 소리 내 읽는다.</p>
+  <ol class="steps">
+    <li><b>먼저 듣는다</b><span>문단 앞 ▶를 눌러 원어민 소리를 듣는다. 뜻은 해석하지 않고 소리만 듣는다.</span></li>
+    <li><b>성대모사하듯 따라 읽는다</b><span>큰 소리로 처음부터 끝까지 읽는다. 발음과 억양을 그대로 흉내 낸다. 쉼표에서 숨 쉬고, 앞에 앉은 사람에게 설명해 주듯 천천히 읽는다.</span></li>
+    <li><b>녹음해서 들어 본다</b><span>읽을 때는 잘한 것 같아도, 녹음을 들으면 어색한 곳이 들린다. 그 문단만 다시 듣고 다시 읽는다. 입에 붙었다 싶으면 끝낸다.</span></li>
+  </ol>
+  <ul class="rules">
+    <li>다 이해 안 돼도 괜찮다. 같은 글을 몇 번 소리 내 읽다 보면 뜻이 저절로 잡힌다.</li>
+    <li>모르는 단어는 찾지 않는다. 자주 나오는 단어는 결국 뇌가 알아서 익힌다. 정 궁금한 것만 영영사전으로 보고, 한국어로 번역하지 않는다.</li>
+    <li>외우지 않는다. 소리 내 읽기만 해도 머리에 남고, 필요할 때 입으로 나온다.</li>
+    <li>일주일에 하루는 영어를 쉰다.</li>
+  </ul>
+  <details class="why">
+    <summary>왜 이렇게 읽나</summary>
+    <p>우리는 한국어를 문법책이나 단어장으로 익히지 않았다. 몇 년을 듣고 흉내 내고 말하다 보니, 어느새 머리보다 혀가 먼저 말하게 됐다.</p>
+    <p>정찬용 박사는 이걸 체화라고 부른다. 자전거나 수영처럼 몸이 익히는 거라, 한동안 쉬어도 다시 하면 된다. 외운 단어는 시간이 지나면 잊히지만, 입에 붙은 소리는 남는다.</p>
+    <p>나도 이 방법으로 영어를 익혔다. 박사님께 배우면서 처음엔 듣기만 했고, 그다음엔 원서를 소리 내 읽으며 걸어 다녔다.</p>
+    <p class="src">방법 출처: 정찬용 박사의 영어공부 절대로 하지 마라와 그 개정판. 설명은 책 내용을 바탕으로 직접 정리했다. 원고 음성은 AI 음성이다.</p>
+  </details>
+  <button class="primary start" id="start" type="button">첫 문단 듣고 시작하기</button>
+</details>
+
+  <div class="bar">
+    <button id="listen-all" class="primary" type="button">전체 듣기</button>
+    <button id="stop" type="button">멈춤</button>
+    <select id="rate" aria-label="속도">
+      <option value="0.8">0.8x</option>
+      <option value="0.9">0.9x</option>
+      <option value="1" selected>1.0x</option>
+    </select>
+    <button id="size" type="button" aria-label="글자 크기">Aa</button>
+    <span class="spacer"></span>
+    <button id="rec" class="rec" type="button">내 목소리 녹음</button>
+  </div>
+  <div id="rec-out" class="rec-out"><audio id="rec-audio" controls></audio><a id="rec-save" href="#">내 낭독 저장</a></div>
+
+    <article class="script" lang="en" data-audio="1">
+    <h3>A number about my money</h3>
+    <p class="p"><span class="t">I have been a Tesla investor for almost eight years.</span></p>
+    <p class="p"><span class="t">On the last Sunday of November, The Wall Street Journal reported that SpaceX and Tesla are in talks to merge. No cash would change hands. Tesla shareholders would give up their Tesla shares and get SpaceX shares back. The two sides could sign an agreement by the end of the year or soon after.</span></p>
+    <p class="p"><span class="t">The report had a number in it. Some investors and advisers think Tesla shareholders will want a premium of 20 percent or more before they vote yes. A premium is extra money on top of the market price. If a share trades at 400 dollars, a 20 percent premium means it is counted as 480.</span></p>
+    <p class="p"><span class="t">So that number is about my money.</span></p>
+    <h3>A doctor's question</h3>
+    <p class="p"><span class="t">Within a day, a Korean heart doctor posted a long article about it on X. He writes under the name Angina Pectoris, and he owns both stocks. He says that after many years with patients he has one habit. Whenever he hears a percentage, he asks, "Percent of what?"</span></p>
+    <p class="p"><span class="t">He followed that one question all the way through the deal. I am going to walk through the main steps here. You only need to add, subtract, multiply and divide.</span></p>
+    <h3>Nobody has agreed to 20 percent</h3>
+    <p class="p"><span class="t">Start with where the number comes from. The two companies have not agreed on it. It is a guess from people outside the room about what it will take to win the vote.</span></p>
+    <p class="p"><span class="t">And the vote is hard to win. Tesla needs a yes from more than half of all its shares, counting the ones whose owners never vote. A share that stays home counts as a no. So the price has to be good enough to make quiet shareholders pick up their phones and vote.</span></p>
+    <h3>Like changing money</h3>
+    <p class="p"><span class="t">The doctor compares a stock deal to changing money. You hand over one kind of money and get another kind back, and what matters is the rate.</span></p>
+    <p class="p"><span class="t">On the Friday before the report, Tesla closed at 400 dollars and SpaceX closed at about 134. Divide one by the other, and one Tesla share was worth almost exactly three SpaceX shares. Add a 20 percent premium, and one Tesla share gets about 3.6 SpaceX shares, worth 480 dollars.</span></p>
+    <p class="p"><span class="t">That part is easy. The trouble is that two contracts can both say "20 percent" and pay very different amounts.</span></p>
+    <h3>Which day?</h3>
+    <p class="p"><span class="t">The first thing to ask is which day's prices the 20 percent is added to.</span></p>
+    <p class="p"><span class="t">On October 20, Elon Musk confirmed that both boards had set up committees to look at a merger. That day Tesla closed at about 374 dollars and SpaceX at about 148. Put a 20 percent premium on those prices, and one Tesla share gets 3.03 SpaceX shares.</span></p>
+    <p class="p"><span class="t">But Tesla has gone up since then, and SpaceX has gone down. At that Friday's prices, 3.03 SpaceX shares were worth about 405 dollars. Tesla itself was already at 400. So the contract would say 20 percent, and a Tesla shareholder would be getting a little more than 1 percent.</span></p>
+    <h3>Shares or dollars?</h3>
+    <p class="p"><span class="t">The second thing to ask is what gets fixed. It can be a number of shares, or it can be a number of dollars.</span></p>
+    <p class="p"><span class="t">Say the contract fixes the number of shares at 3.6. After that, the value moves with SpaceX's stock price. If SpaceX falls 10 percent, those shares are worth 432 dollars, and the premium is down to 8 percent. If SpaceX falls to about 111 dollars, they are worth 400, and the premium is gone. It works the other way too. If SpaceX goes up, Tesla shareholders get more.</span></p>
+    <h3>Who pays for it?</h3>
+    <p class="p"><span class="t">Then there is the question of who pays. When I get a better rate, somebody on the other side gets a worse one. Here that somebody is the people who already own SpaceX.</span></p>
+    <p class="p"><span class="t">The Journal's round numbers are 1.6 trillion dollars for Tesla and 1.8 trillion for SpaceX. With a 20 percent premium, Tesla is counted as 1.92 trillion. That gives Tesla shareholders about 51.6 percent of the new company, and SpaceX shareholders the rest.</span></p>
+    <p class="p"><span class="t">Now suppose the market says the new company is worth just the two added together, 3.4 trillion. Then the Tesla side holds about 1.75 trillion. That is 9.7 percent more than before, and it is a long way from 20. The SpaceX side holds 8.6 percent less than before. Nothing new was made. One side's gain is the other side's loss.</span></p>
+    <p class="p"><span class="t">For Tesla shareholders to get the full 20 percent while SpaceX shareholders lose nothing, the market has to value the new company at 3.72 trillion. That is 320 billion dollars of new value, and the merger itself has to create it.</span></p>
+    <h3>What I will look for</h3>
+    <p class="p"><span class="t">My last post was about an article saying that Tesla pays a price for staying apart from SpaceX. This one is about the price of joining.</span></p>
+    <p class="p"><span class="t">Nothing has been signed. There is no rate yet, and the Tesla shareholder meeting on December 3 has no merger vote on its list.</span></p>
+    <p class="p"><span class="t">I lean toward Musk, and I have for almost eight years. So I have three questions ready for the day the contract comes out. Twenty percent of which day's price? Is the fixed thing a number of shares or a number of dollars? And what does the market think the two companies are worth together?</span></p>
+    <p class="p"><span class="t">Whatever number is in the headline, I will go to those three lines first.</span></p>
+  </article>
+
+  <footer>
+    낭독 원고 · <a href="https://www.threads.com/@worldwideworkalot">@worldwideworkalot</a>. 심장내과 의사 Angina Pectoris가 X에 쓴 글의 계산을 따라가며 쉬운 영어로 직접 썼다. <a href="https://x.com/yeoulabba/status/2127361767752012075">의사 선생님 원문 보기</a>. 투자 권유가 아니다.
+    <br><a href="../">다른 낭독 원고</a>
+  </footer>
+</div>
+<script src="../assets/reader.js"></script>
+</body>
+</html>
